@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "started_at": "2026-02-16T00:00:00.000Z",
+  "skillLevel": "beginner",
+  "currentLesson": 4,
+  "xp": 75,
+  "achievements": [],
+  "skippedLessons": [],
+  "lessons": {
+    "1": { "status": "completed", "completedAt": "2026-02-16T00:00:00.000Z" },
+    "2": { "status": "completed", "completedAt": "2026-02-16T00:00:00.000Z" },
+    "3": { "status": "completed", "completedAt": "2026-02-16T00:00:00.000Z" }
+  }
+}
